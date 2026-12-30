@@ -21,15 +21,16 @@ def test_error_types() -> None:
 
 def garden_operations(operation_number: int) -> None:
     if operation_number == 0:
-        result = int("abc")
+        int("abc")
     elif operation_number == 1:
-        result = 10/ 0
+        10 / 0
     elif operation_number == 2:
-        result = open("/non/existent/file")
+        open("/non/existent/file")
     elif operation_number == 3:
-        result = "abc" + 0
+        "abc" + 0
     elif operation_number == 4:
-        result = 42 + 0
+        42 + 0
+
 
 if __name__ == "__main__":
     test_error_types()
